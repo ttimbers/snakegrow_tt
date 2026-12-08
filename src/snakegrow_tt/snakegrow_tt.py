@@ -2,11 +2,14 @@ def growth_rate(start_mm: float, end_mm: float, days: int) -> float:
     """Calculate growth rate in millimetres per day between two captures."""
     return (end_mm - start_mm) / days
 
+
 import pandas as pd
+
 
 def load_growth_data(path: str) -> pd.DataFrame:
     """Load gartersnake growth data from a CSV file into a DataFrame."""
     return pd.read_csv(path)
+
 
 def add_growth_rate(data: pd.DataFrame) -> pd.DataFrame:
     """Add a growth rate column to a gartersnake growth DataFrame."""

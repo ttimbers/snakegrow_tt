@@ -1,6 +1,7 @@
 import matplotlib.pyplot as plt
 import pandas as pd
 
+
 def plot_growth_rate(data: pd.DataFrame):
     """Plot growth rate against starting body length, coloured by sex."""
     colors = {"male": "tab:blue", "female": "tab:orange", "unknown": "tab:gray"}
